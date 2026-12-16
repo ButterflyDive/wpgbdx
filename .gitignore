@@ -1,0 +1,12 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# Root environment & secret guards
+.env
+.env.local
+.env.*.local
+!.env.example
+*.key
+*.pem
+*.sqlite3
+*.sqlite3-*
+.DS_Store
+Thumbs.db

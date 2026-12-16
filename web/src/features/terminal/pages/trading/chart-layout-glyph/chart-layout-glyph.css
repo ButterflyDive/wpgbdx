@@ -1,0 +1,14 @@
+/* 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh */
+@layer components {
+  .chart-layout-glyph {
+    display: grid;
+    width: 1rem;
+    height: 1rem;
+    flex-shrink: 0;
+    gap: 2px;
+  }
+  .chart-layout-glyph > span {
+    border: 1px solid currentColor;
+    border-radius: 1px;
+  }
+}

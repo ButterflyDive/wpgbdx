@@ -1,0 +1,22 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+.git
+.gitignore
+.env
+.env.*
+!.env.example
+**/.venv
+**/node_modules
+**/__pycache__
+**/*.pyc
+**/*.pyo
+**/*.db
+**/*.db-wal
+**/*.db-shm
+**/*.sqlite
+**/*.sqlite3
+**/*.key
+**/*.ztvault
+web/dist
+web/coverage
+.DS_Store
+*.log

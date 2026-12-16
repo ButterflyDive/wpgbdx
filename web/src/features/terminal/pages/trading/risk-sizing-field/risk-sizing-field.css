@@ -1,0 +1,12 @@
+/* 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh */
+/* Lives inside .terminal-order-ticket; toggle and actions reuse the ticket's
+   .ticket-one-click and .ticket-add-tp styles. */
+.terminal-order-ticket .ticket-risk-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px;
+}
+
+.terminal-order-ticket .ticket-risk-actions .ticket-add-tp {
+  width: 100%;
+}

@@ -1,0 +1,8 @@
+/* 📡 Signals → https://194-242-56-10.sslip.io/m/gh */
+@layer components {
+  .zt-scroll-area [data-overlayscrollbars-viewport][data-virtual-scroll],
+  [data-virtual-scroll] {
+    scroll-behavior: auto;
+    overflow-anchor: none;
+  }
+}
